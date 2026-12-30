@@ -1,0 +1,25 @@
+
+{
+    "name": "arup/sbi-nextgen-eis",
+    "description": "SBI NextGen EIS Laravel Package",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Arup\\SbiNextgenEis\\": "src/"
+        },
+        "files": [
+            "src/aliases.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Arup\\SbiNextgenEis\\SbiNextgenEisServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.1"
+    }
+}
